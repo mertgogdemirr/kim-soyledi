@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kim söyledi? Gizlilik Politikası</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=Inter:wght@400;600;700&display=swap">
+<style>
+/* Layout: one narrow reading column under a sticker-style masthead, matching the app's flat game-show look */
+:root {
+  --bg: #FFF4E0; --fg: #141414; --muted: #5a5446; --card: #ffffff;
+  --blue: #1E3FD8; --yellow: #FFD23F; --coral: #FF5A3C; --line: #141414;
+  --display: "Archivo", "Arial Black", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1a5c; --fg: #FFF4E0; --muted: #c4c8e6; --card: #18257a; --line: #050a2a; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #0f1a5c; --fg: #FFF4E0; --muted: #c4c8e6; --card: #18257a; --line: #050a2a; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.65 var(--body); }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 28px; }
+.mast { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.sticker { font: 900 clamp(28px, 7vw, 40px)/1 var(--display); font-stretch: 125%; padding: 8px 14px;
+  border: 2.5px solid #141414; border-radius: 12px; box-shadow: 5px 5px 0 #141414; color: #141414; }
+.kim { background: var(--yellow); transform: rotate(-3deg); }
+.soy { background: var(--coral); color: #FFF4E0; transform: rotate(2deg); }
+h1 { font: 700 22px/1.3 var(--body); margin: 8px 0 0; text-wrap: balance; }
+.meta { color: var(--muted); font-size: 14px; margin: 0; }
+.summary { background: var(--card); border: 2.5px solid var(--line); border-radius: 18px; box-shadow: 5px 5px 0 var(--line);
+  padding: 18px 20px; }
+.summary p { margin: 0; font-weight: 600; }
+section { display: flex; flex-direction: column; gap: 8px; }
+h2 { font: 700 13px/1.2 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0; }
+section p, section ul { margin: 0; max-width: 65ch; }
+ul { padding-left: 1.2em; display: flex; flex-direction: column; gap: 4px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+.tbl { overflow-x: auto; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid color-mix(in srgb, var(--fg) 18%, transparent); vertical-align: top; }
+th { font-weight: 700; }
+hr { border: 0; border-top: 1px solid color-mix(in srgb, var(--fg) 18%, transparent); margin: 8px 0; width: 100%; }
+.en p { color: var(--muted); font-size: 15px; }
+</style>
+
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div class="mast"><span class="sticker kim">KİM</span><span class="sticker soy">SÖYLEDİ?</span></div>
+    <h1>Gizlilik Politikası</h1>
+    <p class="meta">Son güncelleme: 1 Aralık 2026</p>
+  </header>
+
+  <div class="summary"><p>Kim söyledi? hesap istemez, reklam göstermez, analiz aracı kullanmaz ve kişisel veri toplamaz.</p></div>
+
+  <section>
+    <h2>Telefonunda kalanlar</h2>
+    <p>Aşağıdakiler yalnızca senin cihazında saklanır, bize ya da başka bir yere gönderilmez:</p>
+    <ul>
+      <li>Oyunda kullandığın takma ad</li>
+      <li>Oda sahibi olarak yazdığın kendi soruların</li>
+      <li>Ses açık/kapalı ayarı</li>
+      <li>Rastgele üretilen bir oyuncu kimliği (aynı odaya yeniden bağlanabilmen için)</li>
+    </ul>
+    <p>Uygulamayı silince bunların hepsi de silinir.</p>
+  </section>
+
+  <section>
+    <h2>Oyun sırasında paylaşılanlar</h2>
+    <p>Bir odaya katıldığında takma adın, cevapların ve puanın odadaki diğer oyunculara iletilir. Bunun iki yolu vardır:</p>
+    <div class="tbl"><table>
+      <tr><th>Bağlantı</th><th>Nasıl çalışır</th></tr>
+      <tr><td>Yakındaki telefonlar</td><td>Telefonlar aynı Wi‑Fi ya da Bluetooth üzerinden doğrudan konuşur. Bunun için iOS "Yerel Ağ" izni ister. Veri hiçbir sunucuya gitmez.</td></tr>
+      <tr><td>İnternet</td><td>Oyun mesajları Supabase'in gerçek zamanlı mesajlaşma hizmeti (sunucu: Frankfurt, AB) üzerinden odadaki telefonlara aktarılır. Mesajlar veritabanına yazılmaz; oyun bitince kaybolur.</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Toplamadıklarımız</h2>
+    <p>E-posta, telefon numarası, konum, rehber, fotoğraf ya da cihaz reklam kimliği istemeyiz. Uygulamada üçüncü taraf reklam veya analiz yazılımı yoktur. Seni başka uygulama ve sitelerde izlemeyiz.</p>
+  </section>
+
+  <section>
+    <h2>Çocuklar</h2>
+    <p>Uygulama çocuklardan bilerek veri toplamaz. Takma ad olarak gerçek adını kullanmak zorunda değilsin.</p>
+  </section>
+
+  <section>
+    <h2>Sözler ve isimler</h2>
+    <p>Oyundaki sözler kamuya açık kaynaklardan (kitaplar, röportajlar, programlar) alınmıştır. Uygulamanın adı geçen kişilerle bir bağlantısı yoktur ve onlar tarafından desteklenmez.</p>
+  </section>
+
+  <section>
+    <h2>Değişiklikler ve iletişim</h2>
+    <p>Bu politika değişirse bu sayfa güncellenir ve tarih yenilenir. Sorular için <a href="destek.html">destek sayfasını</a> kullanabilirsin.</p>
+  </section>
+
+  <hr>
+
+  <section class="en" lang="en">
+    <h2>In English</h2>
+    <p>Kim söyledi? needs no account, shows no ads and uses no analytics. Your nickname, custom questions and settings stay on your device. During a game, your nickname, answers and score are sent to the other players in the room, either directly between nearby phones or through Supabase's realtime messaging service (Frankfurt, EU), which does not store the messages. We do not collect contact details, location or advertising identifiers, and we do not track you.</p>
+  </section>
+</main>
+
+</body>
+</html>

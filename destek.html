@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kim söyledi? Destek</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,900&family=Inter:wght@400;600;700&display=swap">
+<style>
+:root { --bg:#FFF4E0; --fg:#141414; --muted:#5a5446; --card:#fff; --line:#141414; --yellow:#FFD23F; --coral:#FF5A3C;
+  --display:"Archivo","Arial Black",system-ui,sans-serif; --body:"Inter",system-ui,-apple-system,sans-serif; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0f1a5c; --fg:#FFF4E0; --muted:#c4c8e6; --card:#18257a; --line:#050a2a; color-scheme: dark } }
+body { margin:0; background:var(--bg); color:var(--fg); font:400 16px/1.65 var(--body); }
+.wrap { max-width:680px; margin:0 auto; padding:40px max(16px,env(safe-area-inset-right,0px)) 64px max(16px,env(safe-area-inset-left,0px)); display:flex; flex-direction:column; gap:26px; }
+.mast { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+.sticker { font:900 clamp(28px,7vw,40px)/1 var(--display); font-stretch:125%; padding:8px 14px; border:2.5px solid #141414; border-radius:12px; box-shadow:5px 5px 0 #141414; color:#141414; }
+.kim { background:var(--yellow); transform:rotate(-3deg); } .soy { background:var(--coral); color:#FFF4E0; transform:rotate(2deg); }
+h1 { font:700 22px/1.3 var(--body); margin:8px 0 0; }
+h2 { font:700 13px/1.2 var(--body); letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0; }
+section { display:flex; flex-direction:column; gap:8px; } section p, section ul { margin:0; max-width:65ch; }
+ul { padding-left:1.2em; display:flex; flex-direction:column; gap:6px; }
+.card { background:var(--card); border:2.5px solid var(--line); border-radius:18px; box-shadow:5px 5px 0 var(--line); padding:18px 20px; }
+a { color:inherit; font-weight:700; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div class="mast"><span class="sticker kim">KİM</span><span class="sticker soy">SÖYLEDİ?</span></div>
+    <h1>Destek</h1>
+  </header>
+
+  <div class="card"><p><strong>Bir sorun mu yaşadın ya da önerin mi var?</strong> <a href="https://github.com/mertgogdemirr/kim-soyledi/issues/new">Buradan bize yaz</a>; en kısa sürede dönüş yapıyoruz.</p></div>
+
+  <section>
+    <h2>Sık sorulanlar</h2>
+    <ul>
+      <li><strong>Arkadaşım odaya katılamıyor.</strong> Oda kodunu doğru yazdığından ve oda sahibinin uygulamasının açık olduğundan emin olun. Yan yanaysanız aynı Wi‑Fi'a bağlanın ve iOS'un "Yerel Ağ" izin sorusuna "İzin Ver" deyin (Ayarlar › Kim söyledi? › Yerel Ağ).</li>
+      <li><strong>Oyun sırasında bağlantı koptu.</strong> Uygulama 45 saniye boyunca kendiliğinden yeniden bağlanır. Oda sahibinin telefonu kilitlenirse oyun açıldığında devam eder.</li>
+      <li><strong>Satın aldığım paket görünmüyor.</strong> Uygulamada lobi › Paketler › "Tam Sürüm ile hepsini aç" ekranındaki "Satın alımları geri yükle" düğmesine dokunun. Aynı Apple hesabıyla giriş yaptığınızdan emin olun.</li>
+      <li><strong>Arkadaşlarımın da satın alması gerekiyor mu?</strong> Hayır. Paketleri oda sahibi alır, odadaki herkes o paketlerle oynar.</li>
+      <li><strong>İade almak istiyorum.</strong> App Store satın alımlarının iadesini Apple yönetir: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+      <li><strong>Bir sözün kaynağı yanlış.</strong> Bize yazın, kontrol edip bir sonraki güncellemede düzeltiriz.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Gizlilik</h2>
+    <p>Uygulama hesap istemez, veri toplamaz, reklam göstermez. Ayrıntılar: <a href="./">Gizlilik Politikası</a>.</p>
+  </section>
+</main>
+</body>
+</html>
